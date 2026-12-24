@@ -1,0 +1,15 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "app.pictureshow",
+   "sha256_cert_fingerprints": [
+    "9A:14:D2:09:69:DB:F2:AF:70:2D:B9:97:14:C1:DA:A7:74:0E:FD:DE:B6:A2:20:A1:22:63:25:76:E3:D9:BB:D2",
+    "BF:13:CA:18:CC:C6:02:F8:93:E9:16:BF:31:6B:36:AC:80:4B:3B:5C:5A:8B:A0:33:A9:07:4B:9A:24:47:89:72"
+   ]
+  }
+ }
+]
