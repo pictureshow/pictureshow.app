@@ -26,7 +26,7 @@
 <main class="wrap narrow"><article class="doc">
 <h1>Privacy policy</h1>
 <p>Pictureshow is a Jellyfin client for Android TVs, phones and tablets, published by Legitimate LLC. This policy covers
-the Pictureshow app and the pictureshow.app website. It was last changed on 24 December 2026.</p>
+the Pictureshow app and the pictureshow.app website. It was last changed on 25 December 2026.</p>
 <h2>What the app sends, and where</h2>
 <p>Pictureshow talks to the Jellyfin servers you sign in to. It has no ads, no analytics, no crash reporting and no account
 with us, and it sends nothing to Legitimate LLC. The few other places it contacts are listed under "Other places".</p>
@@ -102,10 +102,11 @@ doesn't encrypt them.</p>
 queue, unsent places and downloads. Downloads on a memory card that isn't in the device go when the app next starts with
 the card in. The app asks your server to cancel the access token and deletes it once that is done. If the server can't
 be reached, the app keeps the token, the server's address and its access keys, uses them for nothing else, and asks
-again while it runs and each time it starts. If the server never answers again, clear the app's data to delete them.</p>
+again while it runs and each time it starts. When the server hasn't answered for 30 days, the app asks one last time and
+then deletes the token anyway.</p>
 <p>Your user name, the server's address and your PIN stay, so you can sign in again. Removing the account on the first page
 deletes the name and the PIN; removing the server deletes the address and its access keys, once the server has cancelled
-the token. Cached artwork and your choices of audio and subtitles can stay until you clear the app's data.</p>
+the token or those 30 days are over. Cached artwork and your choices of audio and subtitles can stay until you clear the app's data.</p>
 <p>Uninstalling deletes everything the app keeps on the device, but not downloads on a memory card that isn't in it. Sign
 out first, while your server can be reached, so it cancels the token.</p>
 <p>The app writes technical notes about playback to your device's own log, with your server's IDs for titles. It doesn't
